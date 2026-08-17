@@ -37,10 +37,8 @@ body {
   font-size: clamp(2rem, 6vw, 3.5rem);
   font-weight: 300;
   letter-spacing: 0.15em;
-  margin-bottom: 38rem;
+  margin-bottom: clamp(2rem, 40vh, 40rem);
   font-family:'EB Garamond', serif;
-  margin-bottom: 40rem;
-  
 }
 
 
@@ -692,4 +690,108 @@ body.gb-hero .sp-wrapper {
   filter: drop-shadow(0 0 30px rgba(212, 175, 55, 0.25));
   pointer-events: none;
   user-select: none;
+}
+
+/* ==========================================================
+   iPad / tablet responsiveness
+   Covers iPad mini/iPad (768–820px), iPad Air (820px),
+   iPad Pro 11" (834px) and 12.9" (1024px), both orientations.
+   ========================================================== */
+
+/* Safari on iPad can report 100vh taller than the visible area
+   when toolbars are showing. This falls back gracefully on
+   browsers that don't support it (invalid values are ignored). */
+body.sp-page {
+  height: 100vh;
+  height: -webkit-fill-available;
+}
+
+/* General tablet tightening — reclaim space on iPad-width screens */
+@media (max-width: 1024px) {
+  .sp-panel {
+    margin: 0 1.5rem 1.5rem;
+    padding: 1.5rem;
+  }
+
+  .sp-topbar {
+    padding: 1.5rem 1.75rem;
+  }
+
+  .sp-stats-grid {
+    gap: 2rem 2rem;
+  }
+
+  .sp-logo {
+    width: min(720px, 68vw);
+  }
+}
+
+/* Fix the topbar grid overflow bug: the centered title's
+   white-space:nowrap forces the middle grid column to its full
+   unwrapped width, which crowds out the search box / buttons on
+   either side once the viewport gets to iPad portrait widths.
+   Stacking everything into one centered column sidesteps it
+   entirely, on any topbar layout (students / add-student pages). */
+@media (max-width: 900px) {
+  .sp-topbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .sp-title--top {
+    white-space: normal;
+    order: -1;
+  }
+
+  .sp-topbar-right {
+    align-items: center;
+    width: 100%;
+  }
+
+  .sp-search-group {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .sp-back-link {
+    align-self: center;
+    padding-top: 0;
+  }
+}
+
+/* iPad portrait: hero page + form spacing */
+@media (max-width: 834px) {
+  .sp-wrapper {
+    padding: 1.5rem;
+  }
+
+  .sp-panel--form {
+    padding: 1.75rem;
+  }
+
+  .sp-connection-main {
+    grid-template-columns: 1fr;
+  }
+
+  .sp-connection-photo {
+    max-width: 220px;
+    margin: 0 auto;
+  }
+}
+
+/* iPad landscape has limited vertical height (~768–834px) while
+   body.sp-page locks to a fixed viewport height — trim vertical
+   padding so content isn't cramped against the panel edges. */
+@media (orientation: landscape) and (max-height: 850px) {
+  .sp-topbar {
+    padding: 1rem 1.75rem;
+  }
+
+  .sp-panel {
+    margin: 0 1.5rem 1rem;
+    padding: 1.25rem;
+  }
 }
