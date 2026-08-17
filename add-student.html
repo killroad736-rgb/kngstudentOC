@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KNG DATABASE — Add a Student</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="sp-page sp-page--scroll">
+
+  <header class="sp-topbar">
+    <a href="students.html" id="sp-back-link" class="sp-back-link">&larr; BACK</a>
+
+    <h1 class="sp-title sp-title--sm sp-title--top">ADD A STUDENT</h1>
+
+    <div class="sp-topbar-right">
+      <div class="sp-eyebrow sp-eyebrow--topbar">KINZOKU ACADEMY STUDENT</div>
+    </div>
+  </header>
+
+  <section class="sp-panel sp-panel--form">
+    <form id="sp-student-form" class="sp-form">
+
+      <div class="sp-form-section">
+        <div class="sp-field-row">
+          <div class="sp-field">
+            <label class="sp-label" for="firstname">First name</label>
+            <input class="sp-input" type="text" id="firstname" name="firstname" />
+          </div>
+          <div class="sp-field">
+            <label class="sp-label" for="lastname">Last name</label>
+            <input class="sp-input" type="text" id="lastname" name="lastname" />
+          </div>
+          <div class="sp-field">
+            <label class="sp-label" for="middlename">Middle name</label>
+            <input class="sp-input" type="text" id="middlename" name="middlename" />
+          </div>
+        </div>
+
+        <div class="sp-field-row">
+          <div class="sp-field">
+            <label class="sp-label" for="age">Age</label>
+            <input class="sp-input" type="number" min="0" id="age" name="age" />
+          </div>
+          <div class="sp-field">
+            <label class="sp-label" for="dob">Date of birth</label>
+            <input class="sp-input" type="date" id="dob" name="dob" />
+          </div>
+          <div class="sp-field">
+            <label class="sp-label" for="aliases">Aliases</label>
+            <input class="sp-input" type="text" id="aliases" name="aliases" />
+          </div>
+        </div>
+
+        <div class="sp-field-row">
+          <div class="sp-field">
+            <label class="sp-label">Gender</label>
+            <div class="sp-radio-group">
+              <label class="sp-radio-option">
+                <input type="radio" name="gender" value="female" />
+                <span>Female</span>
+              </label>
+              <label class="sp-radio-option">
+                <input type="radio" name="gender" value="male" />
+                <span>Male</span>
+              </label>
+              <label class="sp-radio-option">
+                <input type="radio" name="gender" value="nonbinary" />
+                <span>Non-Binary</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="sp-field">
+            <label class="sp-label">Calamity eligibility</label>
+            <div class="sp-radio-group">
+              <label class="sp-radio-option">
+                <input type="radio" name="calamity" value="yes" />
+                <span>Yes</span>
+              </label>
+              <label class="sp-radio-option">
+                <input type="radio" name="calamity" value="no" />
+                <span>No</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="sp-field">
+          <label class="sp-label" for="quote">Personal quote</label>
+          <input class="sp-input" type="text" id="quote" name="quote" />
+        </div>
+      </div>
+
+      <div class="sp-form-section">
+        <div class="sp-section-title">Strengths</div>
+        <div class="sp-field-row">
+          <div class="sp-field">
+            <input class="sp-input" type="text" id="strength1" name="strength1" placeholder="Strength 1" />
+          </div>
+          <div class="sp-field">
+            <input class="sp-input" type="text" id="strength2" name="strength2" placeholder="Strength 2" />
+          </div>
+          <div class="sp-field">
+            <input class="sp-input" type="text" id="strength3" name="strength3" placeholder="Strength 3" />
+          </div>
+        </div>
+      </div>
+
+      <div class="sp-form-section">
+        <div class="sp-section-title">Weaknesses</div>
+        <div class="sp-field-row">
+          <div class="sp-field">
+            <input class="sp-input" type="text" id="weakness1" name="weakness1" placeholder="Weakness 1" />
+          </div>
+          <div class="sp-field">
+            <input class="sp-input" type="text" id="weakness2" name="weakness2" placeholder="Weakness 2" />
+          </div>
+          <div class="sp-field">
+            <input class="sp-input" type="text" id="weakness3" name="weakness3" placeholder="Weakness 3" />
+          </div>
+        </div>
+      </div>
+
+      <div class="sp-form-section">
+        <div class="sp-field">
+          <label class="sp-label" for="description">Brief description of personality and skills</label>
+          <textarea class="sp-input sp-textarea" id="description" name="description" rows="4"></textarea>
+        </div>
+      </div>
+
+      <div class="sp-form-section">
+        <div class="sp-section-title">Backstory</div>
+        <div class="sp-field">
+          <label class="sp-label" for="backstory_childhood">Childhood years</label>
+          <textarea class="sp-input sp-textarea" id="backstory_childhood" name="backstory_childhood" rows="5"></textarea>
+        </div>
+        <div class="sp-field">
+          <label class="sp-label" for="backstory_teenage">Teenage years</label>
+          <textarea class="sp-input sp-textarea" id="backstory_teenage" name="backstory_teenage" rows="5"></textarea>
+        </div>
+      </div>
+
+      <div class="sp-form-section">
+        <div class="sp-stats-grid">
+
+          <div class="sp-stats-column">
+            <div class="sp-section-title">Regular Stats</div>
+
+            <div class="sp-stat-field">
+              <label class="sp-label" for="stat-intelligence">Intelligence</label>
+              <select class="sp-input sp-select" id="stat-intelligence" name="stat_intelligence">
+                <option value="-5">INEXPERT (-5)</option>
+                <option value="-2">POOR (-2)</option>
+                <option value="-1">INEPT (-1)</option>
+                <option value="0" selected>AVERAGE (0)</option>
+                <option value="1">ADEPT (+1)</option>
+                <option value="2">EXCELLENT (+2)</option>
+                <option value="5">PROFICIENT (+5)</option>
+              </select>
+            </div>
+
+            <div class="sp-stat-field">
+              <label class="sp-label" for="stat-perceptiveness">Perceptiveness</label>
+              <select class="sp-input sp-select" id="stat-perceptiveness" name="stat_perceptiveness">
+                <option value="-5">INEXPERT (-5)</option>
+                <option value="-2">POOR (-2)</option>
+                <option value="-1">INEPT (-1)</option>
+                <option value="0" selected>AVERAGE (0)</option>
+                <option value="1">ADEPT (+1)</option>
+                <option value="2">EXCELLENT (+2)</option>
+                <option value="5">PROFICIENT (+5)</option>
+              </select>
+            </div>
+
+            <div class="sp-stat-field">
+              <label class="sp-label" for="stat-charisma">Charisma</label>
+              <select class="sp-input sp-select" id="stat-charisma" name="stat_charisma">
+                <option value="-5">INEXPERT (-5)</option>
+                <option value="-2">POOR (-2)</option>
+                <option value="-1">INEPT (-1)</option>
+                <option value="0" selected>AVERAGE (0)</option>
+                <option value="1">ADEPT (+1)</option>
+                <option value="2">EXCELLENT (+2)</option>
+                <option value="5">PROFICIENT (+5)</option>
+              </select>
+            </div>
+
+            <div class="sp-stat-field">
+              <label class="sp-label" for="stat-leadership">Leadership</label>
+              <select class="sp-input sp-select" id="stat-leadership" name="stat_leadership">
+                <option value="-5">INEXPERT (-5)</option>
+                <option value="-2">POOR (-2)</option>
+                <option value="-1">INEPT (-1)</option>
+                <option value="0" selected>AVERAGE (0)</option>
+                <option value="1">ADEPT (+1)</option>
+                <option value="2">EXCELLENT (+2)</option>
+                <option value="5">PROFICIENT (+5)</option>
+              </select>
+            </div>
+
+            <div class="sp-stat-field">
+              <label class="sp-label" for="stat-teamwork">Teamwork</label>
+              <select class="sp-input sp-select" id="stat-teamwork" name="stat_teamwork">
+                <option value="-5">INEXPERT (-5)</option>
+                <option value="-2">POOR (-2)</option>
+                <option value="-1">INEPT (-1)</option>
+                <option value="0" selected>AVERAGE (0)</option>
+                <option value="1">ADEPT (+1)</option>
+                <option value="2">EXCELLENT (+2)</option>
+                <option value="5">PROFICIENT (+5)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="sp-stats-column">
+            <div class="sp-section-title">Physical Stats</div>
+
+            <div class="sp-stat-field">
+              <label class="sp-label" for="stat-combativeness">Combativeness</label>
+              <select class="sp-input sp-select" id="stat-combativeness" name="stat_combativeness">
+                <option value="-5">INEXPERT (-5)</option>
+                <option value="-2">POOR (-2)</option>
+                <option value="-1">INEPT (-1)</option>
+                <option value="0" selected>AVERAGE (0)</option>
+                <option value="1">ADEPT (+1)</option>
+                <option value="2">EXCELLENT (+2)</option>
+                <option value="5">PROFICIENT (+5)</option>
+              </select>
+            </div>
+
+            <div class="sp-stat-field">
+              <label class="sp-label" for="stat-fortitude">Fortitude</label>
+              <select class="sp-input sp-select" id="stat-fortitude" name="stat_fortitude">
+                <option value="-5">INEXPERT (-5)</option>
+                <option value="-2">POOR (-2)</option>
+                <option value="-1">INEPT (-1)</option>
+                <option value="0" selected>AVERAGE (0)</option>
+                <option value="1">ADEPT (+1)</option>
+                <option value="2">EXCELLENT (+2)</option>
+                <option value="5">PROFICIENT (+5)</option>
+              </select>
+            </div>
+
+            <div class="sp-stat-field">
+              <label class="sp-label" for="stat-prudence">Prudence</label>
+              <select class="sp-input sp-select" id="stat-prudence" name="stat_prudence">
+                <option value="-5">INEXPERT (-5)</option>
+                <option value="-2">POOR (-2)</option>
+                <option value="-1">INEPT (-1)</option>
+                <option value="0" selected>AVERAGE (0)</option>
+                <option value="1">ADEPT (+1)</option>
+                <option value="2">EXCELLENT (+2)</option>
+                <option value="5">PROFICIENT (+5)</option>
+              </select>
+            </div>
+
+            <div class="sp-stat-field">
+              <label class="sp-label" for="stat-strength">Strength</label>
+              <select class="sp-input sp-select" id="stat-strength" name="stat_strength">
+                <option value="-5">INEXPERT (-5)</option>
+                <option value="-2">POOR (-2)</option>
+                <option value="-1">INEPT (-1)</option>
+                <option value="0" selected>AVERAGE (0)</option>
+                <option value="1">ADEPT (+1)</option>
+                <option value="2">EXCELLENT (+2)</option>
+                <option value="5">PROFICIENT (+5)</option>
+              </select>
+            </div>
+
+            <div class="sp-stat-field">
+              <label class="sp-label" for="stat-dexterity">Dexterity</label>
+              <select class="sp-input sp-select" id="stat-dexterity" name="stat_dexterity">
+                <option value="-5">INEXPERT (-5)</option>
+                <option value="-2">POOR (-2)</option>
+                <option value="-1">INEPT (-1)</option>
+                <option value="0" selected>AVERAGE (0)</option>
+                <option value="1">ADEPT (+1)</option>
+                <option value="2">EXCELLENT (+2)</option>
+                <option value="5">PROFICIENT (+5)</option>
+              </select>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="sp-form-section">
+        <div class="sp-section-title">Connections</div>
+
+        <div class="sp-connections-list" id="sp-connections-list"></div>
+
+        <div class="sp-form-actions sp-form-actions--secondary">
+          <button type="button" class="sp-enter-btn sp-enter-btn--sm" id="sp-add-connection-btn">+ Add a Connection</button>
+        </div>
+      </div>
+
+      <div class="sp-form-actions">
+        <button type="button" class="sp-enter-btn sp-enter-btn--ghost" id="sp-preview-btn">Preview</button>
+        <button type="submit" class="sp-enter-btn">Save Student</button>
+      </div>
+
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
